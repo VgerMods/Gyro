@@ -1,7 +1,7 @@
 ﻿-- Gyro: Get Your Raid On!  by Vger-Azjol-Nerub
 -- www.vgermods.com
 -- 
--- Version 1.2.1
+-- Version 1.3.0
 -- 
 ------------------------------------------------------------
 

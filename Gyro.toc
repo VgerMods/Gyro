@@ -1,6 +1,6 @@
-## Interface: 120105
+## Interface: 120107, 16001
 ## Title: Gyro: Get Your Raid On!
-## Version: 1.2.1
+## Version: 1.3.0
 ## Notes: Gyro lets you assign a batch of commands to be run when entering or leaving a raid.
 ## SavedVariablesPerCharacter: GyroOptions
 

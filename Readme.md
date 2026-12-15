@@ -112,50 +112,22 @@ Here are some tips for using Gyro with other mods.
 **GyroEndRaid:**  
 `/hearkitty off`
 
-### KLHThreatMeter (KTM)
-
-**GyroStartRaid:**  
-`/ktm g s`
-
-**GyroEndRaid:**  
-`/ktm g h`
-
-### Omen
-
-As of writing, Omen has a slash command to toggle the display, but not to explicitly turn it on or off.  But, there's a workaround.
-
-**GyroStartRaid:**  
-`/script Omen:Toggle(true)`
-
-**GyroEndRaid:**  
-`/script Omen:Toggle(false)`
-
-### Grid
-
-**GyroStartRaid:**  
-`/script GridLayoutFrame:Show()`
-
-**GyroEndRaid:**  
-`/script GridLayoutFrame:Hide()`
-
-### Spirit Versus Intellect UI
-
-**GyroStartRaid:**  
-`/sviui show`
-
-**GyroEndRaid:**  
-`/sviui hide`
-
 ## Contacting the author
+
+I do not expect to make further significant changes to Gyro. It’s been an honor to be a part of your journeys through Azeroth.
 
 * [See all of my addons](https://www.vgermods.com)
 * You can reach me on [Facebook](https://www.facebook.com/vgermods)
-* Leave a comment on [CurseForge](https://www.curseforge.com/wow/addons/gyro-get-your-raid-on)
+* I am no longer regularly monitoring [CurseForge](https://www.curseforge.com/wow/addons/gyro-get-your-raid-on)
 * Email vger at vgermods.com
 
 ## Updates
 
-Please note that this addon is not in active development.
+### Version 1.3.0
+
+I do not expect to make further significant changes to Gyro. It’s been an honor to be a part of your journeys through Azeroth.
+
+* Gyro is now licensed under the MIT license, which is not interesting to you unless you're also an addon author and does not affect the way that the addon functions. (Previously, it was licensed under Creative Commons Attribution-NonCommercial-NoDerivs 3.0.)
 
 ### Version 1.2.1
 
@@ -238,4 +210,4 @@ Please note that this addon is not in active development.
 ---
 by Vger-Azjol-Nerub—[www.vgermods.com](https://www.vgermods.com)
 
-© 2006-2026 Travis Spomer. This mod is released under the Creative Commons [Attribution-NonCommercial-NoDerivs 3.0](http://creativecommons.org/licenses/by-nc-nd/3.0) license. By using the mod you agree to the terms of the license.
+© 2006-2026 Travis Spomer. This mod is released under the [MIT license](License.txt). By using the mod you agree to the terms of the license.
